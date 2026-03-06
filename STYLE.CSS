@@ -1,0 +1,9 @@
+.recipe-card
+{
+    font-size: 60px;
+    text-align: center;
+    margin: 150px;
+    background-color: rgb(244, 34, 108);
+    padding: 60px;
+    border:2px solid black;
+}
